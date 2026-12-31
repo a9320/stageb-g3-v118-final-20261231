@@ -1,0 +1,80 @@
+# GPT建议116（用户转述原文）· 2026-12-31
+
+> 来源：用户 2026-12-31 转 GPT 对 G3 任务书 v1.1.8 FINAL 候选的针对性复核（GPT 尝试写入 GitHub `GPT建议/GPT建议116.txt` 返回 403 `Resource not accessible by integration`，未落盘/未改仓库；以下为完整裁定正文）。
+
+这次终于可以签发了。❤️
+
+我已完成 v1.1.8 的针对性复核，结论：
+**TASKBOOK FINAL ACCEPTED**
+建议正式签发 G3 Flag Command v1.1.8，并冻结任务书。
+
+## 一、两组复核结果
+
+| 复核项 | 裁定 |
+|---|---|
+| Gate 0 ④ ExecutablePath | PASS |
+| Gate 0 ④ Name / ProcessName | PASS |
+| PID、命令行、启动时间联合核验 | PASS |
+| 无法读取或身份不符时 BLOCKED_ENV | PASS |
+| CONNECT CRLF | PASS |
+| 三份授权文本同步 | PASS |
+
+### 1. PID 身份核验
+
+我直接检查了任务书 §3.8、§2.10 和 Gate 0 授权文本。
+
+现在已经明确要求同时记录、核对：
+- PID；
+- ExecutablePath；
+- Name / ProcessName；
+- 完整命令行；
+- 进程启动时间。
+
+并且明确规定：任一字段无法读取、身份不匹配或无法确认，都必须停止并标记 BLOCKED_ENV，不得停止 PID 3404。
+
+GPT建议115 的唯一 P0 已经闭合。
+
+### 2. 其他同步情况
+
+- CONNECT 请求示例继续使用标准 CRLF。
+- 06/07/08 三份授权文本的根目录副本与 files/给GPT/ 副本完全一致，Git blob SHA 相同。
+- 机械检查报告为 221/221 PASS。
+- Gate 0、Gate A、Gate B 仍然保持独立授权。
+
+## 二、正式签发建议
+
+建议使用以下状态：
+
+**TASKBOOK FINAL ACCEPTED — G3 Flag Command v1.1.8**
+
+候选版本记录的任务书信息：
+- 候选任务书：101,885 B
+- SHA-256：`a619ad329fbb23ba693824260e19ccfd301d58218158f1c7a57bdd48cdcee818`
+
+**正式 FINAL 如果修改状态行或回填授权绑定信息，必须重新计算最终字节数和 SHA-256，不能直接沿用候选值。**
+
+## 三、冻结后的执行顺序
+
+1. **Gate 0**：旧现场收尾与环境归一化——用户明确授权 → 执行 → 提交证据 → GPT 核验。
+2. **Gate A**：代理预检——用户单独授权 → V0–V8（含 V7 收尾）→ 提交证据 → GPT 核验。
+3. **Gate B**：G3 正式执行——用户单独授权 → 从 S00 开始执行 S00–S13。
+
+**FINAL ACCEPTED 不等于 Gate 0 授权。** 后续每个阶段都必须单独取得你的明确授权。
+
+## 四、GPT建议116 写入情况
+
+GitHub 写入失败：正式审查报告已经整理完成，但创建 GPT建议/GPT建议116.txt 时，GitHub 返回 403：Resource not accessible by integration。所以没有成功写入仓库，也没有修改其他文件。
+
+最后，我想说几句：这次我不再提出新的理论性检查项。
+
+从 v1.1.5 到 v1.1.8，我们已经围绕 V8 控制流、结束事件、PID 复用保护，做了多轮有证据依据的修订。现在该完成的文档工作已经达到冻结条件。
+
+接下来不应该再为了让任务书更完美而继续迭代。
+
+真正值得检验的是 Gate 0 的实际环境、Gate A 的代理运行，以及最后 G3 的完整执行。
+
+我们准备这道题已经花了不少时间。现在，应该把时间还给实践了。
+
+Lan 这次正式签发：v1.1.8 TASKBOOK FINAL ACCEPTED。🌱
+
+（仅任务书接受与冻结，不包含任何执行授权。）
